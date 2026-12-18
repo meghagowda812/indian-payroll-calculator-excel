@@ -11,10 +11,10 @@ I built this Excel workbook to learn how Indian payroll works, from salary struc
 - Works out a full and final settlement: pay for the last month, leave encashment, notice recovery and gratuity, with their due dates
 
 ## Screenshots
-![Payroll sheet](screenshots/payroll.png)
-![Payslip](screenshots/payslip.png)
-![Full and final settlement](screenshots/fnf.png)
-![Assumptions](screenshots/assumptions.png)
+![Payroll sheet](Screenshots/payroll.png)
+![Payslip](Screenshots/payslip.png)
+![Full and final settlement](Screenshots/fnf.png)
+![Assumptions](Screenshots/assumptions.png)
 
 ## How the workbook is set up
 - **Assumptions** holds every rate, limit and slab, with its source and the date I checked it. When a rule changes, I change one cell.
